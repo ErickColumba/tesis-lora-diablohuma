@@ -1,0 +1,13 @@
+# imagenes y datos (no se versionan; tienen licencias propias)
+originales/
+train/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.txt
+!requirements.txt
+# python
+__pycache__/
+*.pyc
+.venv/
